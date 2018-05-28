@@ -1,1 +1,1 @@
-Welcome to the PortalMR wiki!
+Welcome to the Portal Mixed Reality wiki!
